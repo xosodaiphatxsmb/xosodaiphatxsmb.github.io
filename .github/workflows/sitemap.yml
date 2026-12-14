@@ -32,7 +32,7 @@ jobs:
           import subprocess
 
 
-          base_url = "https://xosodaiphatxsmb.github.io/"
+          base_url = "https://xosodaiphatxsmb.github.io"
           excluded = {"404.html"}
 
 
